@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_MSAG" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <T100A>
+    <ARBGB>ZMESSAGE_F11</ARBGB>
+    <MASTERLANG>E</MASTERLANG>
+   </T100A>
+   <T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZMESSAGE_F11</ARBGB>
+     <MSGNR>000</MSGNR>
+     <TEXT>Sorry, Data not Found!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZMESSAGE_F11</ARBGB>
+     <MSGNR>001</MSGNR>
+     <TEXT>Sorry, &amp;1 Code is Data not Found!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZMESSAGE_F11</ARBGB>
+     <MSGNR>002</MSGNR>
+     <TEXT>&amp;1 &amp;2 &amp;3 &amp;4</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZMESSAGE_F11</ARBGB>
+     <MSGNR>003</MSGNR>
+     <TEXT>&amp; &amp; &amp; &amp;</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZMESSAGE_F11</ARBGB>
+     <MSGNR>004</MSGNR>
+     <TEXT>Please Enter the right Operator.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZMESSAGE_F11</ARBGB>
+     <MSGNR>005</MSGNR>
+     <TEXT>Cannot Divide by Zero!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZMESSAGE_F11</ARBGB>
+     <MSGNR>006</MSGNR>
+     <TEXT>Please Enter &apos;S&apos; or &apos;R&apos;</TEXT>
+    </T100>
+   </T100>
+   <I18N_LANGS>
+    <LANGU>3</LANGU>
+   </I18N_LANGS>
+   <T100_TEXTS>
+    <item>
+     <SPRSL>3</SPRSL>
+     <MSGNR>000</MSGNR>
+     <TEXT>데이터를 찾을 수 없습니다!</TEXT>
+    </item>
+    <item>
+     <SPRSL>3</SPRSL>
+     <MSGNR>006</MSGNR>
+     <TEXT>&apos;S&apos; 또는 &apos;R&apos;을 입력해주세요.</TEXT>
+    </item>
+   </T100_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_FUGR" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <AREAT>Unit 4 Exercise 8 175p</AREAT>
+   <INCLUDES>
+    <SOBJ_NAME>LZBC400_F11_COMPTOP</SOBJ_NAME>
+    <SOBJ_NAME>SAPLZBC400_F11_COMP</SOBJ_NAME>
+   </INCLUDES>
+   <FUNCTIONS>
+    <item>
+     <FUNCNAME>Z_BC400_F11_COMP_PERCENTAGE</FUNCNAME>
+     <SHORT_TEXT>Unit 4 Exercise 9 179p</SHORT_TEXT>
+     <IMPORT>
+      <RSIMP>
+       <PARAMETER>IV_ACT</PARAMETER>
+       <REFERENCE>X</REFERENCE>
+       <TYP>BC400_ACT</TYP>
+      </RSIMP>
+      <RSIMP>
+       <PARAMETER>IV_MAX</PARAMETER>
+       <REFERENCE>X</REFERENCE>
+       <TYP>BC400_MAX</TYP>
+      </RSIMP>
+     </IMPORT>
+     <EXPORT>
+      <RSEXP>
+       <PARAMETER>EV_PERCENTAGE</PARAMETER>
+       <REFERENCE>X</REFERENCE>
+       <TYP>BC400_PERC</TYP>
+      </RSEXP>
+     </EXPORT>
+     <EXCEPTION>
+      <RSEXC>
+       <EXCEPTION>DIVISION_BY_ZERO</EXCEPTION>
+      </RSEXC>
+     </EXCEPTION>
+     <DOCUMENTATION>
+      <RSFDO>
+       <PARAMETER>IV_ACT</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Current Value for Percentage Calculation</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>IV_MAX</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Maximum Value for Exponent Calculation</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>EV_PERCENTAGE</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Result of Percentage Calculation with Two Decimal Places</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>DIVISION_BY_ZERO</PARAMETER>
+       <KIND>X</KIND>
+       <STEXT>Cannot Divide by Zero.</STEXT>
+      </RSFDO>
+     </DOCUMENTATION>
+    </item>
+   </FUNCTIONS>
+  </asx:values>
+ </asx:abap>
+</abapGit>
