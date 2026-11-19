@@ -95,6 +95,124 @@
      </DOCUMENTATION>
     </item>
     <item>
+     <FUNCNAME>Z_GET_BOOKING_LIST_01_F11</FUNCNAME>
+     <SHORT_TEXT>Get Data Booking List</SHORT_TEXT>
+     <IMPORT>
+      <RSIMP>
+       <PARAMETER>IV_CARRID</PARAMETER>
+       <REFERENCE>X</REFERENCE>
+       <TYP>SBOOK-CARRID</TYP>
+      </RSIMP>
+      <RSIMP>
+       <PARAMETER>IV_CONNID</PARAMETER>
+       <REFERENCE>X</REFERENCE>
+       <TYP>SBOOK-CONNID</TYP>
+      </RSIMP>
+      <RSIMP>
+       <PARAMETER>IV_FLDATE</PARAMETER>
+       <REFERENCE>X</REFERENCE>
+       <TYP>SBOOK-FLDATE</TYP>
+      </RSIMP>
+     </IMPORT>
+     <EXPORT>
+      <RSEXP>
+       <PARAMETER>ET_BOOKINGS</PARAMETER>
+       <REFERENCE>X</REFERENCE>
+       <TYP>ZBC400_T_BOOKINGS</TYP>
+      </RSEXP>
+     </EXPORT>
+     <EXCEPTION>
+      <RSEXC>
+       <EXCEPTION>NO_DATA</EXCEPTION>
+      </RSEXC>
+     </EXCEPTION>
+     <DOCUMENTATION>
+      <RSFDO>
+       <PARAMETER>IV_CARRID</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Airline Code</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>IV_CONNID</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Flight Connection Number</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>IV_FLDATE</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Flight date</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>ET_BOOKINGS</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Bookings</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>NO_DATA</PARAMETER>
+       <KIND>X</KIND>
+      </RSFDO>
+     </DOCUMENTATION>
+    </item>
+    <item>
+     <FUNCNAME>Z_GET_BOOKING_LIST_02_F11</FUNCNAME>
+     <SHORT_TEXT>Get Data Booking List</SHORT_TEXT>
+     <IMPORT>
+      <RSIMP>
+       <PARAMETER>IV_CARRID</PARAMETER>
+       <REFERENCE>X</REFERENCE>
+       <TYP>SBOOK-CARRID</TYP>
+      </RSIMP>
+      <RSIMP>
+       <PARAMETER>IV_CONNID</PARAMETER>
+       <REFERENCE>X</REFERENCE>
+       <TYP>SBOOK-CONNID</TYP>
+      </RSIMP>
+      <RSIMP>
+       <PARAMETER>IV_FLDATE</PARAMETER>
+       <REFERENCE>X</REFERENCE>
+       <TYP>SBOOK-FLDATE</TYP>
+      </RSIMP>
+     </IMPORT>
+     <EXPORT>
+      <RSEXP>
+       <PARAMETER>ET_BOOKINGS</PARAMETER>
+       <REFERENCE>X</REFERENCE>
+       <TYP>ZBC400_T_BOOKINGS</TYP>
+      </RSEXP>
+     </EXPORT>
+     <EXCEPTION>
+      <RSEXC>
+       <EXCEPTION>NO_DATA</EXCEPTION>
+      </RSEXC>
+     </EXCEPTION>
+     <DOCUMENTATION>
+      <RSFDO>
+       <PARAMETER>IV_CARRID</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Airline Code</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>IV_CONNID</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Flight Connection Number</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>IV_FLDATE</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Flight date</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>ET_BOOKINGS</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Bookings</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>NO_DATA</PARAMETER>
+       <KIND>X</KIND>
+      </RSFDO>
+     </DOCUMENTATION>
+    </item>
+    <item>
      <FUNCNAME>Z_GET_CONNECTION_F11</FUNCNAME>
      <SHORT_TEXT>Get Data Connection</SHORT_TEXT>
      <IMPORT>
