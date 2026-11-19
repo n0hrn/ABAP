@@ -11,6 +11,13 @@
     <FIXPT>X</FIXPT>
     <UNICODE>X</UNICODE>
    </VSEOCLASS>
+   <DESCRIPTIONS>
+    <SEOCOMPOTX>
+     <CMPNAME>GC_PI</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Result of Percentage Calculation with Two Decimal Places</DESCRIPT>
+    </SEOCOMPOTX>
+   </DESCRIPTIONS>
    <DESCRIPTIONS_SUB>
     <SEOSUBCOTX>
      <CMPNAME>GET_CIRCLE</CMPNAME>

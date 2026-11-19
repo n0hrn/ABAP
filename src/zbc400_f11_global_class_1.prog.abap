@@ -36,23 +36,12 @@ IF ( pa_op = '+' OR
     WHEN '/'.
       gv_result = pa_int1 / pa_int2.
     WHEN '%'.
-      CALL FUNCTION 'Z_BC400_F11_COMP_PERCENTAGE'
+      CALL METHOD zcl_f11_compute=>get_percentage
         EXPORTING
-          iv_act           = pa_int1
-          iv_max           = pa_int2
+          iv_act    = pa_int1
+          iv_max    = pa_int2
         IMPORTING
-          ev_percentage    = gv_result
-        EXCEPTIONS
-          division_by_zero = 1
-          OTHERS           = 2.
-
-      CASE sy-subrc.
-        WHEN 0.
-        WHEN 1.
-          MESSAGE i005.
-        WHEN 2.
-          WRITE :/ 'Unknown Error.'(uer).
-      ENDCASE.
+          ev_result = gv_result.
 
     WHEN 'P'.
       TRY.
