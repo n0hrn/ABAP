@@ -9,6 +9,7 @@ REPORT zabap_f11_14.
 DATA : gt_flights TYPE bc400_t_flights,   "" Internal Table
        gs_flight  TYPE bc400_s_flight.    "" Work Area
 
+
 * Work Area에 데이터 할당
 gs_flight-carrid = 'AA'.
 gs_flight-connid = '0017'.

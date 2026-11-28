@@ -17,7 +17,7 @@ DATA gv_result TYPE p LENGTH 16 DECIMALS 2.
 PARAMETERS : pa_int1 TYPE i,
              pa_int2 TYPE i.
 
-*** Call Subroutineㄷ
+*** Call Subroutine
 * Call by Value
 *PERFORM call_by_value USING pa_int1
 *                            pa_int2
@@ -96,7 +96,7 @@ FORM call_by_reference  USING pv_int1 TYPE i        " -> USING을 쓰나 CHANGIN
 *                    CHANGING cv_result TYPE tv_result.     " -> CHANGING은 리턴을 받는 결과값을 받는 파라미터냐
 
 * Subroutine 안에서 생성된 변수는 Local Variable(지역변수)로, 해당 Subroutine에서만 사용 가능함.
-DATA lv_rest TYPE p LENGTH 16 DECIMALS 1.
+  DATA lv_rest TYPE p LENGTH 16 DECIMALS 1.
 
 
   cv_result = pv_int1 * pv_int2.
