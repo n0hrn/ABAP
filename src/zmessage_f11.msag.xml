@@ -49,6 +49,18 @@
      <MSGNR>006</MSGNR>
      <TEXT>Please Enter &apos;S&apos; or &apos;R&apos;</TEXT>
     </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZMESSAGE_F11</ARBGB>
+     <MSGNR>007</MSGNR>
+     <TEXT>성명을 3자리 이상 입력하여 주세요.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZMESSAGE_F11</ARBGB>
+     <MSGNR>008</MSGNR>
+     <TEXT>부서명을 3자리 이상 입력하여 주세요.</TEXT>
+    </T100>
    </T100>
    <I18N_LANGS>
     <LANGU>3</LANGU>

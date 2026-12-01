@@ -70,12 +70,12 @@
       <RSEXP>
        <PARAMETER>EV_KAGE</PARAMETER>
        <REFERENCE>X</REFERENCE>
-       <TYP>I</TYP>
+       <TYP>INT4</TYP>
       </RSEXP>
       <RSEXP>
        <PARAMETER>EV_LAGE</PARAMETER>
        <REFERENCE>X</REFERENCE>
-       <TYP>I</TYP>
+       <TYP>INT4</TYP>
       </RSEXP>
      </EXPORT>
      <DOCUMENTATION>
@@ -87,10 +87,12 @@
       <RSFDO>
        <PARAMETER>EV_KAGE</PARAMETER>
        <KIND>P</KIND>
+       <STEXT>4 Byte Signed Integer</STEXT>
       </RSFDO>
       <RSFDO>
        <PARAMETER>EV_LAGE</PARAMETER>
        <KIND>P</KIND>
+       <STEXT>4 Byte Signed Integer</STEXT>
       </RSFDO>
      </DOCUMENTATION>
     </item>

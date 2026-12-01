@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_VIEW" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD25V>
+    <VIEWNAME>YVM_DEPT_F11</VIEWNAME>
+    <AS4LOCAL>A</AS4LOCAL>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <AGGTYPE>V</AGGTYPE>
+    <ROOTTAB>YT1002_F11</ROOTTAB>
+    <DDTEXT>부서 유지보수 뷰</DDTEXT>
+    <VIEWCLASS>C</VIEWCLASS>
+    <CUSTOMAUTH>A</CUSTOMAUTH>
+    <GLOBALFLAG>X</GLOBALFLAG>
+   </DD25V>
+   <DD26V_TABLE>
+    <DD26V>
+     <VIEWNAME>YVM_DEPT_F11</VIEWNAME>
+     <TABNAME>YT1002_F11</TABNAME>
+     <TABPOS>0001</TABPOS>
+     <FORTABNAME>YT1002_F11</FORTABNAME>
+    </DD26V>
+   </DD26V_TABLE>
+   <DD27P_TABLE>
+    <DD27P>
+     <VIEWFIELD>MANDT</VIEWFIELD>
+     <TABNAME>YT1002_F11</TABNAME>
+     <FIELDNAME>MANDT</FIELDNAME>
+     <KEYFLAG>X</KEYFLAG>
+    </DD27P>
+    <DD27P>
+     <VIEWFIELD>ORGEH</VIEWFIELD>
+     <TABNAME>YT1002_F11</TABNAME>
+     <FIELDNAME>ORGEH</FIELDNAME>
+     <KEYFLAG>X</KEYFLAG>
+     <SHLPORIGIN>X</SHLPORIGIN>
+    </DD27P>
+    <DD27P>
+     <VIEWFIELD>ORGTX</VIEWFIELD>
+     <TABNAME>YT1002_F11</TABNAME>
+     <FIELDNAME>ORGTX</FIELDNAME>
+    </DD27P>
+   </DD27P_TABLE>
+   <TABL_EXTRAS>
+    <TDDAT>
+     <TABNAME>YVM_DEPT_F11</TABNAME>
+     <CCLASS>&amp;NC&amp;</CCLASS>
+    </TDDAT>
+   </TABL_EXTRAS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

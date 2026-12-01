@@ -4,8 +4,8 @@ FUNCTION z_calc_age_f11.
 *"  IMPORTING
 *"     REFERENCE(IV_BIRTH) TYPE  DATS
 *"  EXPORTING
-*"     REFERENCE(EV_KAGE) TYPE  I
-*"     REFERENCE(EV_LAGE) TYPE  I
+*"     REFERENCE(EV_KAGE) TYPE  INT4
+*"     REFERENCE(EV_LAGE) TYPE  INT4
 *"----------------------------------------------------------------------
 
 * 한국 나이 = 현재 연도 - 출생연도 + 1
