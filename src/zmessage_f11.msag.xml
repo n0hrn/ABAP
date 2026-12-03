@@ -61,6 +61,36 @@
      <MSGNR>008</MSGNR>
      <TEXT>부서명을 3자리 이상 입력하여 주세요.</TEXT>
     </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZMESSAGE_F11</ARBGB>
+     <MSGNR>009</MSGNR>
+     <TEXT>Flight Date를 입력하여 주세요.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZMESSAGE_F11</ARBGB>
+     <MSGNR>010</MSGNR>
+     <TEXT>고객 이름은 3자 이상 입력하여 주세요.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZMESSAGE_F11</ARBGB>
+     <MSGNR>011</MSGNR>
+     <TEXT>Please enter a year</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZMESSAGE_F11</ARBGB>
+     <MSGNR>012</MSGNR>
+     <TEXT>Please enter at least 4 characters for Travel Agency Name</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZMESSAGE_F11</ARBGB>
+     <MSGNR>013</MSGNR>
+     <TEXT>No data exists for the year &amp;1</TEXT>
+    </T100>
    </T100>
    <I18N_LANGS>
     <LANGU>3</LANGU>
