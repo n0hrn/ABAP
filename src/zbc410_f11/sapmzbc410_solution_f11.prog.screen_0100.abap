@@ -1,0 +1,8 @@
+PROCESS BEFORE OUTPUT.
+  MODULE status_0100.
+  MODULE move_to_dynp.
+
+PROCESS AFTER INPUT.
+  MODULE exit AT EXIT-COMMAND.
+  MODULE user_command_0100.
+  MODULE check_sflight.
