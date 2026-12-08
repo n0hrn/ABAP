@@ -10,8 +10,8 @@ DATA : gt_flights TYPE bc400_t_flights,
 
 DATA go_salv TYPE REF TO cl_salv_table.
 
-SELECT-OPTIONS : so_car FOR gs_flight-carrid,
-                 so_con FOR gs_flight-connid.
+SELECT-OPTIONS : so_car FOR gs_flight-carrid MEMORY ID car,
+                 so_con FOR gs_flight-connid MEMORY ID con.
 
 SELECT *
   INTO CORRESPONDING FIELDS OF TABLE gt_flights
