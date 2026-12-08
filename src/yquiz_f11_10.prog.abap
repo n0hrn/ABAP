@@ -28,12 +28,15 @@ DATA : BEGIN OF gs_data,
        gt_data LIKE TABLE OF gs_data.
 
 * 연도 처리방법 1
-DATA : gv_from TYPE sy-datum,
-       gv_to   TYPE sy-datum,
-       gv_name TYPE string.
+DATA : gv_from  TYPE sy-datum,
+       gv_to    TYPE sy-datum,
+       gv_name  TYPE string,
+       gv_fname TYPE string.
 
 * 연도 처리방법 2
 DATA gv_year TYPE string.
+
+FIELD-SYMBOLS : <fs_comp> TYPE any.
 *&---------------------------------------------------------------------*
 *& 2. SELECTION-SCREEN
 *&---------------------------------------------------------------------*
@@ -201,20 +204,36 @@ FORM calc_data.
 *   월별 예약 건수 (출발일 기준)
 *    - fldate+4(2) : YYYYMMDD 에서 4번째 위치부터 2자리 = MM (월)
 *      예) 20260611 → '06' → 6월 필드에 1
-    CASE gs_data-fldate+4(2).
-      WHEN '01'. gs_output-janbookcnt = 1.
-      WHEN '02'. gs_output-febbookcnt = 1.
-      WHEN '03'. gs_output-marbookcnt = 1.
-      WHEN '04'. gs_output-aprbookcnt = 1.
-      WHEN '05'. gs_output-maybookcnt = 1.
-      WHEN '06'. gs_output-junbookcnt = 1.
-      WHEN '07'. gs_output-julbookcnt = 1.
-      WHEN '08'. gs_output-augbookcnt = 1.
-      WHEN '09'. gs_output-sepbookcnt = 1.
-      WHEN '10'. gs_output-octbookcnt = 1.
-      WHEN '11'. gs_output-novbookcnt = 1.
-      WHEN '12'. gs_output-decbookcnt = 1.
-    ENDCASE.
+*    CASE gs_data-fldate+4(2).
+*      WHEN '01'.
+*        gs_output-janbookcnt = 1.
+*      WHEN '02'.
+*        gs_output-febbookcnt = 1.
+*      WHEN '03'.
+*        gs_output-marbookcnt = 1.
+*      WHEN '04'.
+*        gs_output-aprbookcnt = 1.
+*      WHEN '05'.
+*        gs_output-maybookcnt = 1.
+*      WHEN '06'.
+*        gs_output-junbookcnt = 1.
+*      WHEN '07'.
+*        gs_output-julbookcnt = 1.
+*      WHEN '08'.
+*        gs_output-augbookcnt = 1.
+*      WHEN '09'.
+*        gs_output-sepbookcnt = 1.
+*      WHEN '10'.
+*        gs_output-octbookcnt = 1.
+*      WHEN '11'.
+*        gs_output-novbookcnt = 1.
+*      WHEN '12'.
+*        gs_output-decbookcnt = 1.
+*    ENDCASE.
+
+*  gv_fname = 'gs_output-mon' && gs_data-fldate+4(2).
+*  ASSIGN (gv_fname) TO <fs_comp>.
+*  <fs_comp> = 1.
 
 *   예약일 ~ 출발일 일수 (COLLECT 로 여행사별 합계가 쌓임)
     gs_output-bookdatavg = gs_data-fldate - gs_data-order_date.
