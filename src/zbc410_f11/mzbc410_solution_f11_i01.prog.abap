@@ -15,6 +15,7 @@ MODULE check_sflight INPUT.
       AND fldate = sdyn_conn-fldate.
 
   IF sy-subrc <> 0.
+    CLEAR wa_sflight.
     MESSAGE e007(bc410).
   ENDIF.
 ENDMODULE.
@@ -29,5 +30,12 @@ MODULE exit INPUT.
       LEAVE TO SCREEN 0.
     WHEN 'EXIT' OR 'CANC'.
       LEAVE PROGRAM.
+  ENDCASE.
+ENDMODULE.
+
+MODULE USER_COMMAND_0100 INPUT.
+  CASE IO_COMMAND.
+    WHEN 'X'.
+      LEAVE TO SCREEN 0.
   ENDCASE.
 ENDMODULE.

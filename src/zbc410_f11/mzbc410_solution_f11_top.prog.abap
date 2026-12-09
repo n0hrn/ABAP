@@ -7,4 +7,6 @@ TABLES : sdyn_conn.
 
 DATA : wa_sflight TYPE sflight.
 
+DATA : io_command TYPE c LENGTH 1.
+
 DATA : ok_code TYPE sy-ucomm.

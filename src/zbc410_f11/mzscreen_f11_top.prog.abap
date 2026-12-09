@@ -5,6 +5,10 @@ PROGRAM sapmzscreen_f11.
 
 TABLES : sdyn_conn.
 
-DATA : command TYPE c LENGTH 1 VALUE 'X'.
+DATA : command TYPE c LENGTH 1.
 
 DATA : wa_spfli TYPE spfli.
+
+DATA : ok_code TYPE sy-ucomm.
+
+DATA : gv_gubun TYPE i.
